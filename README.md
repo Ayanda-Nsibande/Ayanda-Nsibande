@@ -13,6 +13,15 @@
 </p>
 
 ## 🚀 About Me 
+<p>
+  I'm a <strong>BSc Statistics and Applied Mathematics graduate</strong> from the University of KwaZulu-Natal (UKZN), passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights.
+</p>
+<p>
+  My focus is on building dashboards that get used and applying statistical modelling to solve practical business problems.
+</p>
+<p>
+  When I'm not analysing data, I enjoy ice skating and reading.
+</p>
 
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
