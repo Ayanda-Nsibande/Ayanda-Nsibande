@@ -1,4 +1,13 @@
 <div align="center">
+  <h1>Ayanda Nsibande</h1>
+  <p>Data Analyst | Power BI Developer | BSc Statistics &amp; Applied Math (UKZN)</p>
+</div>
+<p align="center">
+  <a href="https://linkedin.com">LinkedIn</a> &bull;
+  <a href="mailto:ayandazamaswazi62@gmail.com">Email</a>
+</p>
+
+<div align="center">
   <h1>Hi there, I'm Ayanda 👋</h1>
   <img src="https://herokuapp.com" alt="Typing SVG" />
 </div>
